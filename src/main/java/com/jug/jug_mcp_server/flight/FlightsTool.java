@@ -13,9 +13,9 @@ public class FlightsTool {
 
     // Simple static catalog
     private final List<com.jug.jug_mcp_server.flight.model.Flight> catalog = List.of(
-            new Flight("AG303","AeroGo","BLR","DEL","2025-09-15",7200,150),
-            new Flight("SK120","SkyJet","BLR","DEL","2025-09-15",6800,165),
-            new Flight("AI501","Air India","BLR","BOM","2025-09-15",5400,95)
+            new Flight("AG303","AeroGo","BLR","DEL","2025-09-30",7200,150),
+            new Flight("SK120","SkyJet","BLR","DEL","2025-09-30",6800,165),
+            new Flight("AI501","Air India","BLR","BOM","2025-09-30",5400,95)
     );
 
     @Tool(
